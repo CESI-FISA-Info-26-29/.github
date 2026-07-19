@@ -6,7 +6,7 @@ Bienvenue dans l'organisation GitHub officielle des etudiants FISA Informatique 
 
 | N | Projet | Periode | Depot du projet | Moodle |
 |:-:|:--|:--|:--|:--|
-| 0 | Mathematiques | Toute l'annee | [0-Mathematiques](https://github.com/CESI-FISA-Info-26-29/0-Mathematiques) | (a venir) |
+| 0 | Sciences fondamentales de l'ingenieur (mathematiques) | 12/10/2026 au 23/10/2026 | [0-Sciences-Fondamentales-Ingenieur](https://github.com/CESI-FISA-Info-26-29/0-Sciences-Fondamentales-Ingenieur) | [Bloc Moodle](https://moodle.cesi.fr/course/view.php?id=6275) |
 | 1 | S.I. : securite et administration | 16/11/2026 au 18/12/2026 | [1-SI-Securite-Administration](https://github.com/CESI-FISA-Info-26-29/1-SI-Securite-Administration) | [Bloc Moodle](https://moodle.cesi.fr/course/view.php?id=6276) |
 | 2 | Genie logiciel | 25/01/2027 au 26/02/2027 | [2-Genie-Logiciel](https://github.com/CESI-FISA-Info-26-29/2-Genie-Logiciel) | [Bloc Moodle](https://moodle.cesi.fr/course/view.php?id=6277) |
 | 3 | Recherche operationnelle | 12/04/2027 au 05/05/2027 | [3-Recherche-Operationnelle](https://github.com/CESI-FISA-Info-26-29/3-Recherche-Operationnelle) | [Bloc Moodle](https://moodle.cesi.fr/course/view.php?id=6279) |
